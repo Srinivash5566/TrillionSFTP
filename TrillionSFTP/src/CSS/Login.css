@@ -1,0 +1,33 @@
+.MainLogin{
+    background-color: #262627;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.loginFrom{
+    display: flex;
+    flex-direction: column;
+    background-color:bisque;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    gap: 15px;
+}
+.loginFrom input{
+    height: 30px;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    padding: 5px;
+}
+.loginFrom button{
+    height: 30px;
+    margin: 0px;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    background-color:#28a745;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
